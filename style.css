@@ -1,0 +1,23 @@
+.h2 { 
+    display: flex;
+       
+}
+.husi {
+  display: flex;                   
+  gap: 10px;   
+  align-items: center;            
+  padding: 5px;
+}
+
+.husi {
+
+  font-size: 18px;
+}
+.mma {
+    font-size: 50px;
+    margin-right: 40px;
+}   
+.signup {
+    margin-left: 25px;
+}
+
